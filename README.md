@@ -55,7 +55,7 @@ To get started with the project, follow these instructions:
 1. **Clone the repository:**
 
    ```bash
-    git clone https://github.com/Kowshikreddy004/Hospital-Management-System.git
+    https://github.com/24215a3202/Hospital_management.git
    ```
     - First open Hospital-Management-System folder:
      ```bash
